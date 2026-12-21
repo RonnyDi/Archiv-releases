@@ -23,7 +23,7 @@ For Windows and Linux, in 10 languages. Free.
 
 ## Why Archiv Player?
 
-Archiv Player is made for people who keep their music as **files**: MP3, FLAC, M4A, OGG and more, on a disk or a NAS. No streaming service, no account, no ads, no cloud.
+Archiv Player is made for people who keep their music as **files**: MP3, FLAC, M4A, OGG, WMA and more, on a disk or a NAS. No streaming service, no account, no ads, no cloud.
 Point it at your music folder and you get a familiar, quick way to browse, play and tidy up your collection, even with tens of thousands of songs.
 
 ## Features
@@ -90,7 +90,7 @@ Get the files from the [**latest release**](https://github.com/RonnyDi/Archiv-re
 > [!NOTE]
 > **Windows may warn you the first time** ("Windows protected your PC"), because the app is not signed with a paid certificate. Click **More info › Run anyway**. You only need to do this once.
 
-**Supported formats:** MP3, FLAC, M4A/AAC, OGG Vorbis, Opus, WAV and WebM audio.
+**Supported formats:** MP3, FLAC, M4A/AAC, OGG Vorbis, Opus, WAV, WebM and WMA (Windows Media Audio, converted on the fly; DRM-protected files cannot be played).
 
 ## Privacy
 
@@ -109,7 +109,7 @@ Found a bug or have an idea? Open an [issue](https://github.com/RonnyDi/Archiv-r
 
 ## Nederlands
 
-**Archiv Player** is een snelle desktop-muziekspeler voor je eigen muziekbestanden (MP3, FLAC, M4A, OGG, …), voor Windows en Linux. Gratis, zonder account, reclame of cloud.
+**Archiv Player** is een snelle desktop-muziekspeler voor je eigen muziekbestanden (MP3, FLAC, M4A, OGG, WMA, …), voor Windows en Linux. Gratis, zonder account, reclame of cloud.
 
 - **Kolombrowser** Genre › Artiest › Album, snel zoeken, sorteren en kolommen naar wens.
 - **Afspeellijsten** (ook .m3u importeren en exporteren), **slimme lijsten** en **sterren**, die ook in de bestanden zelf worden bewaard.
